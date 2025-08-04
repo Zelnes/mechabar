@@ -1,3 +1,11 @@
+> [!NOTE]
+> Major rewrite in progress. Check [#24](https://github.com/sejjy/mechabar/issues/24) first if you encounter issues or want to suggest features.
+
+> [!NOTE]
+> Developed on a laptop with 1.5x monitor scale. Preview images were taken with 2.0x. If the bar is too small, you can either wait for my first release or clone the [dev branch](https://github.com/sejjy/mechabar/tree/dev) instead.
+
+---
+
 <div align="center">
 
 ## 🤖 mechabar
@@ -176,12 +184,7 @@ You can choose between two styles:
 
 ### Roadmap
 
-Here are some features and improvements planned for future versions:
-
-- [x] Add Sway support
-- [x] Theme switcher
-- [ ] Add more themes
-- [ ] Rewrite scripts
+See [#24](https://github.com/sejjy/mechabar/issues/24).
 
 #
 
