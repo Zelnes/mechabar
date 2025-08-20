@@ -43,8 +43,11 @@ tooltip label {
 #custom-temperature,
 #memory,
 #cpu,
+#tray,
+#custom-notification,
 #idle_inhibitor,
 #clock,
+#custom-agenda,
 #custom-wifi,
 #bluetooth,
 #custom-update,
@@ -71,6 +74,7 @@ tooltip label {
 }
 
 #custom-right1,
+#custom-rightAgenda,
 #custom-right2,
 #custom-right3,
 #custom-right4,
@@ -99,6 +103,12 @@ tooltip label {
   padding-left: 2px;
 }
 
+#custom-rightAgenda {
+  color: @workspaces;
+  background: @main-bg;
+  margin-bottom: 0;
+  padding-left: 2px;
+}
 #workspaces {
   background: @workspaces;
 }
@@ -396,7 +406,7 @@ tooltip label {
 
 * {
   font-family: "JetBrainsMono Nerd Font";
-  font-size: 10px;
+  font-size: 13px;
   font-weight: bold;
 }
 
@@ -417,11 +427,12 @@ tooltip label,
 #custom-left7,
 #custom-left8,
 #custom-right1,
+#custom-rightAgenda,
 #custom-right2,
 #custom-right3,
 #custom-right4,
 #custom-right5 {
-  font-size: 14.68px;
+  font-size: 17.68px;
 }
 
 /* ─────────────────────────────────────────────────┤ left & right inverse ├───
@@ -429,18 +440,18 @@ tooltip label,
 #custom-leftin1,
 #custom-leftin2,
 #custom-rightin1 {
-  font-size: 15.5px;
+  font-size: 18.5px;
 }
 
 /* ──────────────────────────────────────────────────────────┤ distro icon ├───
 */
 #custom-distro {
-  font-size: 14.6px;
+  font-size: 17.6px;
 }
 
 #custom-left5,
 #custom-right2 {
-  font-size: 15.68px;
+  font-size: 18.68px;
 }
 
 /*

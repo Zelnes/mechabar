@@ -3,15 +3,15 @@
 # exit on error
 set -e
 
-if [ "$(basename "$PWD")" != "mechabar" ]; then
-  printf "\n\033[1;31mYou must run this script from the 'mechabar' directory.\033[0m\n"
-  exit 1
-fi
-
-if ! command -v pacman &>/dev/null; then
-  printf "\n\033[1;31mThis script is intended for Arch-based systems only.\033[0m\n"
-  exit 1
-fi
+# if [ "$(basename "$PWD")" != "mechabar" ]; then
+#   printf "\n\033[1;31mYou must run this script from the 'mechabar' directory.\033[0m\n"
+#   exit 1
+# fi
+#
+# if ! command -v pacman &>/dev/null; then
+#   printf "\n\033[1;31mThis script is intended for Arch-based systems only.\033[0m\n"
+#   exit 1
+# fi
 
 backup_files() {
   printf "\n\033[1;34mBacking up existing config files...\033[0m\n"
@@ -114,13 +114,13 @@ restart_waybar() {
   printf "\n\033[1;32mRestarting Waybar...\033[0m\n"
 
   killall waybar || true
-  nohup waybar --config "$HOME/.config/waybar/config.jsonc" --style "$HOME/.config/waybar/style.css" >/dev/null 2>&1 &
+  nohup waybar --config "$HOME/.config/waybar/config.jsonc" --style "$HOME/.config/waybar/style.css" >/tmp/waybar.logs 2>&1 &
 }
 
 main() {
   backup_files
-  install_dependencies
-  install_aur_packages
+  # install_dependencies
+  # install_aur_packages
   copy_configs
   setup_scripts
   restart_waybar

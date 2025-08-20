@@ -6,6 +6,10 @@
 # Rofi config
 config="$HOME/.config/rofi/wifi-menu.rasi"
 
+rofi() {
+  command rofi -m 0 "$@"
+}
+
 options=$(
   echo "  Manual Entry"
   echo "󰤮  Disable Wi-Fi"
@@ -15,7 +19,7 @@ option_disabled="󰤥  Enable Wi-Fi"
 # Rofi window override
 override_ssid="entry { placeholder: \"Enter SSID\"; } listview { lines: 0; padding: 20px 6px; }"
 override_password="entry { placeholder: \"Enter password\"; } listview { lines: 0; padding: 20px 6px; }"
-override_disabled="mainbox { children: [ textbox-custom, listview ]; } listview { lines: 1; padding: 6px 6px 8px; }"
+override_disabled="mainbox { children: [ textbox-custom, listview ]; }"
 
 # Prompt for password
 get_password() {
@@ -43,7 +47,7 @@ while true; do
       rofi -dmenu -i -selected-row 1 -config "${config}" -p " " || pkill -x rofi)
     ;;
   *"disabled"*)
-    selected_option=$(echo "$option_disabled" |
+    selected_option=$(echo "$option_disabled"$'\n' |
       rofi -dmenu -i -config "${config}" -theme-str "${override_disabled}" || pkill -x rofi)
     ;;
   esac

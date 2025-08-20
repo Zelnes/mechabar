@@ -13,9 +13,9 @@ configuration {
 
 window {
   location:                 northeast;
-  anchor:                   north;
+  // anchor:                   north;
   x-offset:                 -3px;
-  y-offset:                 3px;
+  y-offset:                 30px;
   width:                    150px;
   border:                   3px;
   border-radius:            10px;
