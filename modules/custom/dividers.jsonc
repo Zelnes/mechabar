@@ -35,6 +35,10 @@
 		"format": "",
 		"tooltip": false
 	},
+	"custom/left_div#9": {
+		"format": "",
+		"tooltip": false
+	},
 
 	// inverse
 	"custom/left_inv#1": {
@@ -67,6 +71,10 @@
 		"tooltip": false
 	},
 	"custom/right_div#5": {
+		"format": "",
+		"tooltip": false
+	},
+	"custom/right_div#6": {
 		"format": "",
 		"tooltip": false
 	},

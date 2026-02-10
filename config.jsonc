@@ -2,10 +2,13 @@
 	"include": [
 		"~/.config/waybar/modules/*.jsonc",
 		"~/.config/waybar/modules/custom/*.jsonc",
-		"~/.config/waybar/modules/hyprland/*.jsonc"
+		"~/.config/waybar/modules/hyprland/*.jsonc",
+		"~/.config/waybar/modules/extras/tray.jsonc"
 
 		// modules that are not included by default:
-		// "~/.config/waybar/modules/extras/*.jsonc"
+		// "~/.config/waybar/modules/extras/taskbar.jsonc"
+		// "~/.config/waybar/modules/extras/keyboard_state.jsonc"
+		// "~/.config/waybar/modules/extras/wireplumber.jsonc"
 	],
 
 	/*------------
@@ -17,6 +20,8 @@
 		"custom/left_div#1",
 		"hyprland/workspaces",
 		"custom/right_div#1",
+		"custom/agenda",
+		"custom/right_div#6",
 		"hyprland/window"
 	],
 	"modules-center": [
@@ -44,9 +49,12 @@
 	],
 	"modules-right": [
 		"mpris",
-		"custom/left_div#6",
-		"group/pulseaudio",
 		"custom/left_div#7",
+		"tray",
+		"custom/notification",
+		"custom/left_div#8",
+		"group/pulseaudio",
+		"custom/left_div#9",
 		"backlight",
 		"custom/left_div#8",
 		"battery",
