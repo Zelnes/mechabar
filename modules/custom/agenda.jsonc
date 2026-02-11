@@ -1,0 +1,12 @@
+{
+	"custom/agenda": {
+		"exec": "~/.config/waybar/scripts/agenda.sh full",
+		"return-type": "json",
+		"interval": 60,
+		"format": "{icon} {text}",
+		"format-icons": "📅",
+		"on-click": "~/.config/waybar/scripts/agenda.sh open-link",
+		"on-click-right": "~/.config/waybar/scripts/agenda.sh update",
+		"tooltip": true
+	}
+}
