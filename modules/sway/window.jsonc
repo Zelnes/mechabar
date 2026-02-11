@@ -1,0 +1,11 @@
+{
+	"sway/window": {
+		"format": "{}",
+		"rewrite": {
+			"wezterm": "Terminal",
+			"zsh": "Terminal",
+			"~": "Terminal"
+		},
+		"max-length": 50
+	}
+}

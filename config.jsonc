@@ -13,20 +13,21 @@
 	"include": [
 		// modules-left
 		"~/.config/waybar/modules/custom/user.jsonc",
-		"~/.config/waybar/modules/hyprland/workspaces.jsonc",
-		"~/.config/waybar/modules/hyprland/window.jsonc",
+		"~/.config/waybar/modules/sway/workspaces.jsonc",
+		"~/.config/waybar/modules/sway/window.jsonc",
 
 		// modules-center
-		"~/.config/waybar/modules/hyprland/language.jsonc",
+		"~/.config/waybar/modules/sway/language.jsonc",
 		"~/.config/waybar/modules/temperature.jsonc",
 		"~/.config/waybar/modules/memory.jsonc",
 		"~/.config/waybar/modules/cpu.jsonc",
 		"~/.config/waybar/modules/custom/distro.jsonc",
 		"~/.config/waybar/modules/idle_inhibitor.jsonc",
 		"~/.config/waybar/modules/clock.jsonc",
+		"~/.config/waybar/modules/custom/agenda.jsonc",
 		"~/.config/waybar/modules/network.jsonc",
 		"~/.config/waybar/modules/bluetooth.jsonc",
-		"~/.config/waybar/modules/custom/system_update.jsonc",
+		// "~/.config/waybar/modules/custom/system_update.jsonc",
 
 		// modules-right
 		"~/.config/waybar/modules/mpris.jsonc",
@@ -35,12 +36,12 @@
 		"~/.config/waybar/modules/battery.jsonc",
 		"~/.config/waybar/modules/custom/power_menu.jsonc",
 
-		"~/.config/waybar/modules/custom/dividers.jsonc"
+		"~/.config/waybar/modules/custom/dividers.jsonc",
 
 		// modules that are not included by default:
 		// "~/.config/waybar/modules/extras/keyboard_state.jsonc",
 		// "~/.config/waybar/modules/extras/taskbar.jsonc",
-		// "~/.config/waybar/modules/extras/tray.jsonc",
+		"~/.config/waybar/modules/extras/tray.jsonc"
 		// "~/.config/waybar/modules/extras/wireplumber.jsonc"
 	],
 
@@ -51,12 +52,14 @@
 	"modules-left": [
 		"group/user",
 		"custom/left_div#1",
-		"hyprland/workspaces",
+		"sway/workspaces",
 		"custom/right_div#1",
-		"hyprland/window"
+		"custom/agenda",
+		"custom/right_div#1a",
+		"sway/window"
 	],
 	"modules-center": [
-		"hyprland/language",
+		"sway/language",
 		"custom/left_div#2",
 		"temperature",
 		"custom/left_div#3",
@@ -75,7 +78,7 @@
 		"custom/right_div#4",
 		"network",
 		"bluetooth",
-		"custom/system_update",
+		// "custom/system_update",
 		"custom/right_div#5"
 	],
 	"modules-right": [
@@ -86,6 +89,8 @@
 		"backlight",
 		"custom/left_div#8",
 		"battery",
+		"custom/left_div#9",
+		"tray",
 		"custom/left_inv#2",
 		"custom/power_menu"
 	],

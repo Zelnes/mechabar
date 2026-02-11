@@ -1,0 +1,6 @@
+{
+	"sway/language": {
+		"format": " {}",
+		"tooltip-format": "{long}"
+	}
+}

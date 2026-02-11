@@ -1,0 +1,8 @@
+{
+	"sway/workspaces": {
+		"format": "{name}",
+		"on-scroll-up": "swaymsg workspace next",
+		"on-scroll-down": "swaymsg workspace prev",
+		"cursor": true
+	}
+}
