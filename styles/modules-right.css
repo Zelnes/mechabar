@@ -41,8 +41,21 @@
 #battery {
 	background-color: @battery;
 }
+
+/*---------
+    tray
+---------*/
+
+#custom-left_div.9 {
+	background-color: @battery;
+	color: @tray;
+}
+#tray {
+	background-color: @tray;
+	padding: 0 12px;
+}
 #custom-left_inv.2 {
-	color: @battery;
+	color: @tray;
 }
 
 /*----------------
