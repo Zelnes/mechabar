@@ -15,6 +15,19 @@
 	color: @accent;
 }
 
+/*----------
+    mode
+----------*/
+
+#mode {
+	margin-left: 8px;
+	padding: 0 10px;
+	background-color: @peach;
+	color: @main-bg;
+	font-weight: bold;
+	border-radius: 16px;
+}
+
 /*------------------
     Window title
 ------------------*/
