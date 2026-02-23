@@ -1,6 +1,6 @@
 {
 	"mpris": {
-		// "player":
+		"player": "spotify",
 		// "ignored-players":
 		// "interval":
 		"format": "{player_icon} {title} - {artist}",
