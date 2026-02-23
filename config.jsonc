@@ -14,6 +14,7 @@
 		// modules-left
 		"~/.config/waybar/modules/custom/user.jsonc",
 		"~/.config/waybar/modules/sway/workspaces.jsonc",
+		"~/.config/waybar/modules/sway/mode.jsonc",
 		"~/.config/waybar/modules/sway/window.jsonc",
 
 		// modules-center
@@ -53,6 +54,7 @@
 		"group/user",
 		"custom/left_div#1",
 		"sway/workspaces",
+		"sway/mode",
 		"custom/right_div#1",
 		"custom/agenda",
 		"custom/right_div#1a",
