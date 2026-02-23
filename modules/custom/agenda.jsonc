@@ -1,12 +1,11 @@
 {
 	"custom/agenda": {
-		"exec": "~/.config/waybar/scripts/agenda.sh full",
+		"format": "📅 {}",
+		"exec": "nextmeeting --max-title-length 30 --waybar",
+		"on-click": "nextmeeting --open-meet-url",
+		"on-click-middle": "nextmeeting --update-cache",
+		"interval": 59,
 		"return-type": "json",
-		"interval": 60,
-		"format": "{icon} {text}",
-		"format-icons": "📅",
-		"on-click": "~/.config/waybar/scripts/agenda.sh open-link",
-		"on-click-right": "~/.config/waybar/scripts/agenda.sh update",
 		"tooltip": true
 	}
 }
