@@ -67,7 +67,8 @@
 #custom-right_inv.1 {
 	color: @time;
 }
-#idle_inhibitor {
+#idle_inhibitor,
+#custom-idle_inhibit {
 	background-color: @time;
 }
 

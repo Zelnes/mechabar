@@ -1,0 +1,12 @@
+{
+	"custom/idle_inhibit": {
+		"exec": "~/.config/waybar/scripts/idle-inhibit.sh",
+		"on-click": "~/.config/waybar/scripts/idle-inhibit.sh toggle",
+		"return-type": "json",
+		"interval": 5,
+		"format": "{}",
+		"min-length": 3,
+		"max-length": 3,
+		"tooltip": true
+	}
+}

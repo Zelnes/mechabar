@@ -54,6 +54,14 @@
 	background-color: @tray;
 	padding: 0 12px;
 }
+#custom-swaync {
+	background-color: @tray;
+	padding: 0 12px;
+	font-size: 16px;
+}
+#custom-swaync.dnd {
+	color: @overlay1;
+}
 #custom-left_inv.2 {
 	color: @tray;
 }
